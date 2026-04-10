@@ -1,0 +1,33 @@
+ASTRA REPORT
+
+Extracted Text:
+2.4 Identification of the Research Gap
+
+While global and national studies on carbon
+footprints are abundant, there is a distinct lack of
+research that provides a comparative evaluation of
+multiple ML models using high-resolution, recent
+data specifically for Bengaluru (AI-Based Carbon
+Footprint Prediction Models for Sustainable Smart
+City Development, n.d.). Most existing literature
+either focuses on single pollutants or utilizes broad
+datasets that do not account for the specific temporal
+patterns and local "lag features” (previous day AQI)
+of the Bengaluru region (AI-Based Carbon Footprint
+Prediction Models for Sustainable Smart City
+Development, n.d.: Neeraja et al., 2024). This study
+bridges this gap by providing a detailed performance
+comparison of four distinct ML paradigms to
+identify the most efficient model for Bengaluru’s
+transition toward a sustainable, carbon-neutral smart
+city (AI-Based Carbon Footprint Prediction Models
+for Sustainable Smart City Development, n.d.: Teng
+et al., 2025).
+
+
+
+AI Score: 0.109
+Handwriting Similarity: 0.299
+Suspicion Score: 0.346
+
+Final Result: LOW SUSPICION ✅
